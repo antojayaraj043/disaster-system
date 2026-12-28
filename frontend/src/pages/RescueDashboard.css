@@ -1,0 +1,69 @@
+.rescue-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.assignments-list h2,
+.assignments-map h2 {
+  font-size: 1.1rem;
+  color: var(--secondary);
+  margin-bottom: 16px;
+}
+
+.assignment-card {
+  margin-bottom: 16px;
+  border-left: 4px solid var(--accent);
+}
+
+.assignment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.assignment-header h3 {
+  font-size: 1rem;
+  color: var(--secondary);
+}
+
+.assignment-location {
+  color: var(--text-light);
+  font-size: 0.85rem;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 8px;
+}
+
+.assignment-status {
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.assignment-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.assignment-update {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.assignment-update select,
+.assignment-update textarea {
+  padding: 8px 12px;
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 900px) {
+  .rescue-layout {
+    grid-template-columns: 1fr;
+  }
+}

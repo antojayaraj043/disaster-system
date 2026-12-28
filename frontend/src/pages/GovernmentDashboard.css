@@ -1,0 +1,19 @@
+@import './AdminDashboard.css';
+
+.gov-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 24px;
+  margin-top: 24px;
+}
+
+.gov-map h3 {
+  color: var(--secondary);
+  margin-bottom: 16px;
+}
+
+@media (max-width: 1024px) {
+  .gov-layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,261 @@
+.report-details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.report-details-header h1 {
+  font-size: 1.75rem;
+  color: var(--secondary);
+  margin-bottom: 8px;
+}
+
+.report-meta-row {
+  display: flex;
+  gap: 16px;
+  color: var(--text-light);
+  font-size: 0.85rem;
+  flex-wrap: wrap;
+}
+
+.report-meta-row span {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.status-timeline {
+  margin-bottom: 24px;
+}
+
+.status-timeline h3 {
+  margin-bottom: 20px;
+  color: var(--secondary);
+}
+
+.timeline-track {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 8px;
+}
+
+.timeline-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  z-index: 1;
+}
+
+.timeline-dot {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 0.8rem;
+  transition: all 0.3s;
+}
+
+.timeline-step.completed .timeline-dot {
+  background: var(--success);
+}
+
+.timeline-step.active .timeline-dot {
+  background: var(--primary);
+  box-shadow: 0 0 0 4px rgba(231, 76, 60, 0.2);
+}
+
+.timeline-label {
+  font-size: 0.75rem;
+  color: var(--text-light);
+  text-align: center;
+}
+
+.timeline-step.completed .timeline-label,
+.timeline-step.active .timeline-label {
+  color: var(--secondary);
+  font-weight: 600;
+}
+
+.timeline-bar {
+  height: 4px;
+  background: var(--border);
+  border-radius: 2px;
+  position: relative;
+  margin-top: -28px;
+  margin-bottom: 20px;
+}
+
+.timeline-progress {
+  height: 100%;
+  background: linear-gradient(90deg, var(--success), var(--primary));
+  border-radius: 2px;
+  transition: width 0.5s ease;
+}
+
+.report-details-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 24px;
+}
+
+.report-details-main .card,
+.report-details-side .card {
+  margin-bottom: 20px;
+}
+
+.report-details-main h3,
+.report-details-side h3 {
+  color: var(--secondary);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.report-description {
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.image-gallery .gallery-main {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 12px;
+}
+
+.gallery-thumbs {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+}
+
+.gallery-thumbs img {
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+  border-radius: 6px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  opacity: 0.7;
+  transition: all 0.2s;
+}
+
+.gallery-thumbs img.active,
+.gallery-thumbs img:hover {
+  border-color: var(--primary);
+  opacity: 1;
+}
+
+.ai-section {
+  border-left: 4px solid var(--info);
+}
+
+.ai-details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.ai-detail .label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.ai-detail .value {
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.confidence-meter {
+  height: 8px;
+  background: var(--border);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 6px 0;
+}
+
+.confidence-meter .confidence-fill {
+  height: 100%;
+  background: var(--info);
+  border-radius: 4px;
+}
+
+.recommendations h4 {
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+
+.recommendations ul {
+  padding-left: 20px;
+}
+
+.blockchain-section {
+  border-left: 4px solid var(--success);
+}
+
+.blockchain-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border-radius: var(--radius);
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.blockchain-status.verified {
+  background: rgba(39, 174, 96, 0.1);
+  color: var(--success);
+}
+
+.blockchain-hash code {
+  display: block;
+  background: var(--bg);
+  padding: 10px;
+  border-radius: var(--radius);
+  font-size: 0.8rem;
+  word-break: break-all;
+  margin-top: 4px;
+}
+
+.blockchain-block {
+  margin-top: 12px;
+}
+
+.blockchain-block .label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
+
+.admin-actions {
+  border: 2px dashed var(--border);
+}
+
+@media (max-width: 900px) {
+  .report-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-label {
+    font-size: 0.65rem;
+  }
+}

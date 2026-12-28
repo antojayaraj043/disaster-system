@@ -1,0 +1,33 @@
+.status-checklist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-top: 8px;
+}
+
+.check-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #f6f7f9;
+  color: #666;
+}
+
+.check-item.done {
+  background: #e8f8ee;
+  border-color: #27ae60;
+  color: #1e7e34;
+  font-weight: 600;
+}
+
+.check-icon {
+  font-size: 1rem;
+}
+
+.done-icon {
+  color: #27ae60;
+}
